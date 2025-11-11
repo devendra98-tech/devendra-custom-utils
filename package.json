@@ -1,0 +1,25 @@
+{
+  "name": "devendra98-utils",
+  "version": "1.0.0",
+  "description": "My reusable React components library built in TypeScript",
+  "main": "dist/devendra-custom-utils.umd.js",
+  "module": "dist/devendra-custom-utils.es.js",
+  "types": "dist/types/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "vite build && tsc --emitDeclarationOnly --outDir dist/types"
+  },
+  "peerDependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.2",
+    "@types/react-dom": "^19.2.2",
+    "@vitejs/plugin-react": "^4.7.0",
+    "typescript": "^5.9.3",
+    "vite": "^6.4.1"
+  }
+}
